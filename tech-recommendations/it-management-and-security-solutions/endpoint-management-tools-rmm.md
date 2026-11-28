@@ -27,4 +27,4 @@ Remote control (RMM) and **vulnerability / patch management** are related but no
 | **Best for** | Remote support, scripting, inventory | Patching, vulnerabilities, policies, compliance reports |
 | **Nonprofit-friendly pricing** | 10 devices free; nonprofit sales for more | **[200 endpoints free forever](https://tridentstack.com/pricing)**; custom nonprofit / public-sector pricing above that |
 
-Full feature summary: [TridentStack on Security Platforms for Nonprofits](security-platforms-for-nonprofits.md#tridentstack-control---patch-vulnerability--compliance).
+Full feature summary: [TridentStack on Security Platforms for Nonprofits](security-platforms-for-nonprofits.md).
