@@ -105,7 +105,11 @@ We no longer recommend **Phishr** for new deployments. Existing GHT clients may 
 [TridentStack](https://tridentstack.com/) **Control** connects patching, vulnerability management, policy enforcement, and compliance scoring in one remediation workflow. Instead of juggling separate tools for Windows updates, third-party apps, CVE tracking, and STIG-style baselines, teams can see what is exposed, what policy requires, and what to fix next from a single console.
 
 {% hint style="success" %}
-**Free for up to 200 devices.** That tier is a strong fit for smaller nonprofits that want enterprise-style patch and vulnerability visibility without paying for a full security stack on day one.
+**[200 endpoints free forever](https://tridentstack.com/pricing)** — full platform, no credit card, no time limit. That tier covers many small nonprofits outright. Past 200 devices, paid pricing steps down as your fleet grows; see [TridentStack pricing](https://tridentstack.com/pricing) for current rates.
+{% endhint %}
+
+{% hint style="info" %}
+**Nonprofits, schools, and public sector:** Registered nonprofits, charities, public libraries, and local or tribal government agencies can [contact TridentStack](https://tridentstack.com/pricing) for **custom pricing** on larger fleets (proof of status required; **invoice billing** available).
 {% endhint %}
 
 {% hint style="warning" %}
@@ -119,4 +123,4 @@ We no longer recommend **Phishr** for new deployments. Existing GHT clients may 
 * **Apply security settings consistently** across your fleet so laptops and servers follow the same rules.
 * **Track how you are doing** over time with scores and reports you can share with leadership or auditors.
 
-Good Heart Tech uses tools like this to catch problems before they become emergencies and to spend volunteer time on the fixes that matter most. Need more than 200 devices or a paid plan? Contact [TridentStack](https://tridentstack.com/) for current pricing.
+Good Heart Tech uses TridentStack on partner fleets to catch problems before they become emergencies. Partners: see [Vulnerability and Patching Management](../../other-nonprofit-resources/nonprofit-partner-resources/vulnerability-and-patching-management.md). Everyone else: start at [tridentstack.com/pricing](https://tridentstack.com/pricing) or contact TridentStack for nonprofit quotes above the free tier.
