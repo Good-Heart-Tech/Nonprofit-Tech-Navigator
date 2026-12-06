@@ -29,6 +29,15 @@ We recommend only buying PCs that meet these minimum specs:
 * **Storage:** 512 GB **SSD** minimum
 * **Display**: Has a screen that's at least 1080p (1920 x 1080 pixels, AKA Full HD)
 
+### Mac minimum requirements
+
+We recommend Windows for most nonprofits. If your team already uses Macs, buy:
+
+* **Chip:** Apple silicon (M-series), not Intel
+* **Memory:** 16 GB minimum
+* **Storage:** 512 GB SSD minimum
+* **Where:** [Apple](https://www.apple.com/retail/business/), [Apple Certified Refurbished](https://www.apple.com/shop/refurbished/mac), or Amazon listings **sold by Amazon**
+
 ### Docking stations (dual monitors, mixed laptops)
 
 A **universal dock** helps when you swap between **Dell**, **HP**, and **Mac** laptops at a desk—one cable for monitors, Ethernet, keyboard, and mouse. Good Heart Tech often suggests **Plugable** docks in the **~$100–$150** range: solid for office work, widely used in nonprofits, and supported by a US-based help team.
