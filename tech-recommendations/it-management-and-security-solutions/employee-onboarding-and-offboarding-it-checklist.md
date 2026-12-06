@@ -29,7 +29,7 @@ HR, legal, or grants may require extra steps or different timing (same-day shuto
 | **Sign-in safety** | Turn on **two-step verification (MFA)** before they read email or open sensitive files. |
 | **Groups & files** | Add them only to mailing lists, team folders, and apps their role needs—not “everything.” |
 | **Shared inboxes** | For **info@**-style mail, give access through **delegation** or a shared mailbox—never share one password. |
-| **Computer** | Set up org equipment (updates, antivirus). GHT partners: install [support tools](../../other-nonprofit-resources/nonprofit-partner-resources/install-good-heart-techs-support-tools-on-your-computer.md) if you use them. |
+| **Computer** | Set up org equipment (updates, antivirus). GHT partners: install [support tools](../../other-nonprofit-resources/nonprofit-partner-resources/install-good-heart-techs-support-tools-on-your-computer.md) if you use them. Buying a new one? Try the [PC Finder](https://nonprofittools.org/?tool=pcfinder). |
 | **Other logins** | CRM, website, payroll, password manager—create accounts by role, not “admin for all.” |
 | **Basics** | Point them to your policies and phishing tips. If they use a personal PC for work, use a [separate browser profile](../../tech-guides/software-guides/how-to-use-separate-chrome-and-edge-profiles-for-work-and-personal.md). |
 

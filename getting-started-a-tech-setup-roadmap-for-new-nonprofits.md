@@ -120,6 +120,10 @@ Now you can layer on software for the work you actually do, such as fundraising,
 [website-and-dns-services-for-nonprofits.md](tech-recommendations/it-management-and-security-solutions/website-and-dns-services-for-nonprofits.md)
 {% endcontent-ref %}
 
+{% hint style="success" %}
+**Buying computers for your team?** Our free [**PC Finder**](https://nonprofittools.org/?tool=pcfinder) recommends business-grade Windows 11 Pro computers that fit your budget.
+{% endhint %}
+
 ## A few tips as you go
 
 * Take it one step at a time. You do not have to finish everything in a day.

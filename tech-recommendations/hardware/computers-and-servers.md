@@ -9,6 +9,10 @@ description: >-
 For nonprofits, procuring computers and other tech equipment can be challenging on a budget. Below, we outline some great resources for finding low-cost or free computers.
 
 {% hint style="success" %}
+**Not sure which computer to buy?** Try our free [**PC Finder**](https://nonprofittools.org/?tool=pcfinder). Answer 5 quick questions and get computers that meet the specs below, with links to trusted stores.
+{% endhint %}
+
+{% hint style="success" %}
 **If you only pick one:** Buy a Windows 11 Pro laptop with 16 GB RAM and a 512 GB SSD. TechSoup, Dell Refurbished, and the [CTL Reuse Store](https://reuse.ctl.net/) (3R Technology) are the usual starting points.
 {% endhint %}
 
@@ -55,7 +59,7 @@ Buy from Amazon links above or directly from [Plugable](https://plugable.com/). 
 
 ## Computer Sources
 
-Here are some of the places you may consider looking for PCs for your nonprofit:
+Here are some of the places you may consider looking for PCs for your nonprofit. Want a short list picked for you? The free [**PC Finder**](https://nonprofittools.org/?tool=pcfinder) only shows computers from these trusted sources.
 
 {% hint style="warning" %}
 **Avoid Walmart, Costco, Sam’s Club, and similar big-box “doorbuster” PCs** when you can. Those systems often ship with **Windows 11 Home**, trial software, and other **bloatware** that slows the computer and makes support harder. Prefer business-grade or refurb sources below.

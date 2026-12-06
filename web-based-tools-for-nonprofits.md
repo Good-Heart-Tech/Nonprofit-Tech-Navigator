@@ -1,6 +1,6 @@
 ---
 description: >-
-  Free public tools from Good Heart Tech: Nonprofit Tools hub, Nonprofit Monitor, and a read-only Microsoft 365 security audit.
+  Free public tools from Good Heart Tech: Nonprofit Tools hub, PC Finder, Nonprofit Monitor, and a read-only Microsoft 365 security audit.
 icon: globe
 ---
 
@@ -13,6 +13,7 @@ Good Heart Tech also provides [free managed IT (MSP) services](https://goodheart
 ### Start here
 
 * [**Nonprofit Tools Hub**](https://nonprofittools.org/): A simple place to explore all of these tools.
+* [**PC Finder**](https://nonprofittools.org/?tool=pcfinder): Answer 5 quick questions to find a computer that fits your nonprofit and budget.
 * [**Nonprofit Monitor**](https://nonprofitmonitor.org/): Look up nonprofit details and common technologies using IRS and other public data.
 * [**M365 Audit**](https://m365audit.org/): Free, read-only Microsoft 365 security audit for nonprofits. Sample report at [m365audit.org/sample](https://m365audit.org/sample).
 

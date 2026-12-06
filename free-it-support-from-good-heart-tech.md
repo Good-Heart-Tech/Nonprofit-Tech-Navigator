@@ -37,6 +37,7 @@ Good Heart Tech is a volunteer-run **501(c)(3) nonprofit** (EIN **84-3156575**, 
 
 - [Nonprofit Tech Navigator](https://learn.goodhearttech.org/) (this site)
 - [Nonprofit Web Tools](https://nonprofittools.org/)
+- [PC Finder](https://nonprofittools.org/?tool=pcfinder): find a computer that fits your nonprofit
 - [Nonprofit Monitor](https://nonprofitmonitor.org/)
 - [M365 Audit](https://m365audit.org/) — free read-only Microsoft 365 security audit
 

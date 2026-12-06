@@ -17,7 +17,13 @@ For devices managed by Good Heart Tech, you’ll see a desktop shortcut named **
 
 ### Replacing Incompatible Computers
 
-If your device cannot run Windows 11, purchasing a replacement is highly recommended. When selecting a new system, we recommend:
+If your device cannot run Windows 11, purchasing a replacement is highly recommended.
+
+{% hint style="success" %}
+**Need a new computer?** Our free [**PC Finder**](https://nonprofittools.org/?tool=pcfinder) asks 5 quick questions and recommends Windows 11 Pro computers that meet these specs.
+{% endhint %}
+
+When selecting a new system, we recommend:
 
 * **Windows 11 Pro** ([never Home edition](https://teckpath.com/why-you-should-not-use-windows-10-11-home-for-business))
 * **At least 16 GB of RAM**

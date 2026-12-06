@@ -25,3 +25,7 @@ description: >-
 {% hint style="info" %}
 Need to upgrade to Windows 11?  [Here's how](upgrading-to-windows-11.md)
 {% endhint %}
+
+{% hint style="success" %}
+**Computer too old for Windows 11?** Use our free [**PC Finder**](https://nonprofittools.org/?tool=pcfinder) to pick a replacement.
+{% endhint %}
