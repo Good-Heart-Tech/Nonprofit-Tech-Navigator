@@ -13,7 +13,7 @@ icon: fish
 
 ## What this is
 
-**Phin Security** runs short security awareness training and occasional **practice phishing emails** for your organization. **Good Heart Tech** configures Phin with your **Microsoft 365** or **Google Workspace** mail.
+**Phin Security** runs short security awareness training and occasional **practice phishing emails** for your organization. Many of those lessons are videos from **NINJIO**. **Good Heart Tech** configures Phin with your **Microsoft 365** or **Google Workspace** mail. Who each vendor is: [Who Phin and NINJIO are](#who-phin-and-ninjio-are).
 
 * **Training reminders** arrive in your inbox. Open the email and follow the link. No separate password to remember.
 * **Practice phishing** messages are **safe simulations**. They help you learn what to look for. They are not real attacks.
@@ -59,6 +59,28 @@ Gmail may warn you if the sender looks risky. Reporting helps Google and your ad
 * **Contact Good Heart Tech:** [Submit a support ticket](how-to-submit-a-support-ticket-to-good-heart-tech.md) or email [support@goodhearttech.org](mailto:support@goodhearttech.org).
 * **Urgent account concern** (password reset you did not request, money wire request): report the message and contact us right away.
 
+## Who Phin and NINJIO are
+
+**Phin Security** and **NINJIO** are two separate companies. Phin does not own NINJIO, and NINJIO does not own Phin. They work together: Phin runs the training program, and NINJIO makes many of the short training videos Phin uses.
+
+| Name | Role for Good Heart Tech partners |
+| --- | --- |
+| **[Phin Security](https://www.phinsecurity.com/)** | The platform Good Heart Tech configures. It sends training emails, practice phishing emails, and reminders. Staff open a link from the email. There is no separate staff password. |
+| **[NINJIO](https://ninjio.com/)** | A training-content company. Their animated videos (often a few minutes) teach phishing, social engineering, and related habits. Phin includes NINJIO content in the program. Phin also uses other content providers. |
+
+A real training email can mention **NINJIO** even though Good Heart Tech’s program is set up in **Phin**. Seeing “NINJIO” in the subject or the course title is normal. It is not, by itself, a sign the message is fake.
+
+### How to check a NINJIO or AI training email
+
+Training messages are meant to look like ordinary work email. That is why they can feel suspicious. Before you click:
+
+1. You should already be in this program. Good Heart Tech partners with mail on Microsoft 365 or Google Workspace are enrolled by us. A surprise message to someone we have not enrolled is a reason to pause.
+2. Open the message, but **do not** enter a password, a code, or payment details. Real training links do not ask for your Microsoft, Google, or bank login.
+3. Training reminders for this program normally come from Phin (often **no-reply@phinsecurity.com**). Some organizations use a custom sender. NINJIO is the **video**, not the company that delivers the inbox message.
+4. Practice phishing is designed to look like a scam. A training **reminder** or “watch this lesson” email is different: it should point you at the assigned course, not a fake Microsoft or Google sign-in.
+
+If anything still feels wrong, do not click. Report the message (steps above) and [contact Good Heart Tech](how-to-submit-a-support-ticket-to-good-heart-tech.md). We can confirm whether it came from the partner training program.
+
 ## More on what Good Heart Tech provides
 
-Phin is part of our partner security services. See [Available Services for Partners](available-services-for-partners.md).
+Phin, including the NINJIO training videos, is part of our partner security services. See [Available Services for Partners](available-services-for-partners.md). Phin also describes the NINJIO content partnership on [their training page](https://www.phinsecurity.com/phin-training/content/ninjio).
