@@ -16,7 +16,7 @@ icon: fish
 **Phin** sends short training emails and practice phishing emails. Many lessons are videos from **NINJIO**. Good Heart Tech sets this up with your Microsoft 365 or Google Workspace mail. See [Phin and NINJIO](#phin-and-ninjio).
 
 * **Training reminders** arrive in your inbox. Open the email and follow the link. No separate password to remember.
-* **Practice phishing** messages are **safe simulations**. They help you learn what to look for. They are not real attacks.
+* **Practice phishing** messages are **safe simulations**. They help you learn what to look for. They are not real attacks. The link may look odd, for example **betterphish.com**. That domain is one Phin uses for practice.
 * If you click a practice message by mistake, you may see a short **Learning Moment** with tips. No shame, just learning.
 
 ## Real email vs practice
@@ -73,7 +73,7 @@ An email that says **NINJIO** can still be from us. That name is the lesson, not
 It is real if:
 
 * Your organization gets this training from Good Heart Tech.
-* The link opens a short lesson. It does **not** ask for your email password, a code, or money.
+* The link opens a short lesson, or a practice message. A practice link can be **betterphish.com**. It does **not** ask for your email password, a code, or money.
 
 If it asks you to sign in, pay, or share a code, do not click. Report it, then [ask us](how-to-submit-a-support-ticket-to-good-heart-tech.md).
 
