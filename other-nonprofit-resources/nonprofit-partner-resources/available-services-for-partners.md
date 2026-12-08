@@ -23,9 +23,26 @@ Good Heart Tech provides the services below to our nonprofit partners at **no co
 | 🧭 **Consulting & strategic IT planning** | Practical guidance for tech decisions, planning, and vendor conversations. |
 | 🤖 **AI management**                      | Help choosing and rolling out AI tools safely: policies, licenses, admin settings, and staff guidance. See [AI Tools for Nonprofits](../../tech-recommendations/software/ai-tools-for-nonprofits.md). |
 
-### Endpoint and security services
+### Cloud security services
 
-<table><thead><tr><th width="374">Service</th><th>Description</th></tr></thead><tbody><tr><td>🔄 <strong>PC updates, inventory, and remote access (RMM)</strong></td><td>Inventory + patching support, and secure remote help via RMM (remote monitoring and management).</td></tr><tr><td>🧱 <strong>Web &#x26; DNS filtering</strong></td><td>Blocks risky sites by filtering DNS (web address lookups) before a connection.</td></tr><tr><td>🔒 <strong>Endpoint hardening</strong></td><td>Safer baseline settings to reduce common attack paths.</td></tr><tr><td>🎣 <strong>Phishing simulation + training (SAT)</strong></td><td>Practice spotting phishing and build safer habits.</td></tr><tr><td>☁️ <strong>SaaS backups (Microsoft 365 + Google Workspace)</strong></td><td>Backups and restores for cloud email/files. Helps protect against ransomware.</td></tr></tbody></table>
+| Service                                                         | Description                                                              |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| 🎣 **Phishing simulation + training (SAT)**                     | Practice spotting phishing and build safer habits.                       |
+| ☁️ **SaaS backups (Microsoft 365 + Google Workspace)**          | Backups and restores for cloud email/files. Helps protect against ransomware. |
+
+### Endpoint security services
+
+{% hint style="info" %}
+These services apply only when your organization has **organization-owned devices** that you want Good Heart Tech to manage.
+{% endhint %}
+
+| Service                                                         | Description                                                                                          |
+| --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| 🔄 **PC inventory and remote access (RMM)**                     | Inventory and secure remote help via RMM (remote monitoring and management).                         |
+| 🛡️ **Vulnerability and patching**                               | Scans for known security problems and installs updates on Windows, Mac, and Linux.                   |
+| 🦠 **Endpoint detection and response (EDR / antivirus)**        | Monitors devices for malware and other threats, and helps contain or remove them.                    |
+| 🧱 **Web & DNS filtering**                                      | Blocks risky sites by filtering DNS (web address lookups) before a connection.                       |
+| 🔒 **Endpoint hardening**                                       | Safer baseline settings to reduce common attack paths.                                               |
 
 ### Website services
 
