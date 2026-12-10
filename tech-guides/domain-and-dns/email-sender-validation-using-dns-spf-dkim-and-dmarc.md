@@ -14,7 +14,7 @@ DNS changes can take time to take effect. To avoid disruption, we recommend maki
 
 ## Testing Your Current Configuration
 
-To test which of these technologies is currently in place for your organization, type in your domain using [our Domain & DNS Health Check tool](https://dnschecking.org/).  Then, come back here to the sections that need attention.&#x20;
+To test which of these technologies is currently in place for your organization, type in your domain using our free [Domain Analyzer](https://dnschecking.org/).  Then, come back here to the sections that need attention.&#x20;
 
 ## **SPF (Sender Policy Framework)**
 

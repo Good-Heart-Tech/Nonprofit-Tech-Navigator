@@ -1,6 +1,6 @@
 ---
 description: >-
-  Free public tools from Good Heart Tech: Nonprofit Tools hub, PC Finder, Nonprofit Monitor, and a read-only Microsoft 365 security audit.
+  Free public tools from Good Heart Tech: Nonprofit Tools hub, website and domain health checks, PC Finder, Nonprofit Monitor, and a read-only Microsoft 365 security audit.
 icon: globe
 ---
 
@@ -17,6 +17,20 @@ Good Heart Tech also provides [free managed IT (MSP) services](https://goodheart
 * [**Nonprofit Monitor**](https://nonprofitmonitor.org/): Look up nonprofit details and common technologies using IRS and other public data.
 * [**M365 Audit**](https://m365audit.org/): Free, read-only Microsoft 365 security audit for nonprofits. Sample report at [m365audit.org/sample](https://m365audit.org/sample).
 
+### 🌐 Website and domain health checks
+
+These three free tools work as a set. Each one looks at a different part of your organization's web presence, so run all three for a full checkup.
+
+| Tool | What it checks | Use it when |
+|---|---|---|
+| [**Website Check**](https://webcheck.nonprofittools.org/) | Security certificate, HTTPS, security settings, domain renewal, website platform and hosting | You want an overall checkup. Start here. |
+| [**Domain Analyzer**](https://dnschecking.org/) | Email protection (SPF, DKIM, DMARC), MTA-STS, DNSSEC, and every public DNS record | Website Check flags email spoofing, or email lands in spam |
+| [**Broken Link Checker**](https://links.nonprofittools.org/) | Every page of your site, looking for links that lead nowhere | Visitors report dead links, or after a redesign |
+
+{% hint style="info" %}
+**Tip:** Open them from the [Nonprofit Tools Hub](https://nonprofittools.org/?tool=webcheck) and your domain carries over as you switch between the three. You can also link straight to results, for example `https://nonprofittools.org/?tool=webcheck&domain=example.org`.
+{% endhint %}
+
 ### 🔐 Security tools
 
 * [**Password Pusher**](https://push.goodheart.tech/): Share passwords with encrypted links that expire automatically.
@@ -29,8 +43,6 @@ Good Heart Tech also provides [free managed IT (MSP) services](https://goodheart
 * [**File Converter**](https://convert.nonprofittools.org/): Convert documents, images, and media files between common formats.
 * [**Wallpaper Generator**](https://wallpaper.nonprofittools.org/): Create simple branded wallpapers with your logo and colors.
 
-### 📊 Performance and analysis
+### 📶 Internet connection
 
-* [**Domain Analyzer**](https://dnschecking.org/): Review public DNS and email-related records for security and deliverability checks.
 * [**Speed Test**](https://speed.goodheart.tech/): Measure your internet connection speed.
-* [**Web Check**](https://webcheck.goodheart.tech/): Inspect website security, performance, and technical details.
