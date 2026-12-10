@@ -1,7 +1,6 @@
 ---
 description: >-
-  This page outlines why WordPress is a great option for nonprofits and reviews
-  some top recommended WordPress components, like themes and plugins.
+  Why WordPress fits most nonprofits, plus premium plugins available free to nonprofits, recommended free plugins, and the Avada theme.
 icon: wordpress-simple
 ---
 

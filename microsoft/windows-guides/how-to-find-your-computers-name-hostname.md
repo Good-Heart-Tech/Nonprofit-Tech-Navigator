@@ -1,9 +1,7 @@
 ---
 icon: desktop
 description: >-
-  Sometimes, support staff may ask you for your computer’s name (also called the
-  hostname). This is how your computer is identified on a network. Here are a
-  few easy ways to find it.
+  Find your Windows computer's name (hostname) when IT support asks for it.
 ---
 
 # How to Find Your Computer’s Name (Hostname)

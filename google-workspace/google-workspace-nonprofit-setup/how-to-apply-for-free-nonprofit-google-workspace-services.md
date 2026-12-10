@@ -1,8 +1,6 @@
 ---
 description: >-
-  In this article, we'll review how nonprofits can apply for the free Google
-  Workspace offering. To review the benefits for this program, please see our
-  Nonprofit Tech Toolkit.
+  Step-by-step application for free Google Workspace for Nonprofits: Goodstack verification, Google for Nonprofits sign-up, and activation.
 icon: google
 ---
 

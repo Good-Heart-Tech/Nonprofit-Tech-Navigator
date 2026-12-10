@@ -1,8 +1,7 @@
 ---
 icon: circle-info
 description: >-
-  Knowing which version of Windows your computer is running helps you understand
-  what updates and features are available—and whether you need to upgrade.
+  Find out in a few clicks whether a PC runs Windows 10 or Windows 11, and which edition and version.
 ---
 
 # How to Check if You’re Running Windows 10 or 11

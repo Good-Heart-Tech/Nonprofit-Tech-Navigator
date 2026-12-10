@@ -1,5 +1,6 @@
 ---
-description: This guide will help you to purchase your own domain through Cloudflare.
+description: >-
+  Buy a new domain name through Cloudflare Registrar at cost, with free DNS and privacy, for a nonprofit website and email.
 icon: globe
 ---
 

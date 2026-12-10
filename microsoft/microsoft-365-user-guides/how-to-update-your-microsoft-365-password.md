@@ -1,7 +1,6 @@
 ---
 description: >-
-  Sometimes you’ll need to update your Microsoft 365 password—either because it
-  expired or you just want a new one.
+  Change or reset your Microsoft 365 work password when it expires or when you want a new one.
 icon: rotate-left
 ---
 

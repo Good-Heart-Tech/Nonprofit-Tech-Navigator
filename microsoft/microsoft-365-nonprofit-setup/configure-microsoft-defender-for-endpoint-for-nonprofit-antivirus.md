@@ -1,7 +1,6 @@
 ---
 description: >-
-  This document will show you how to configure the Endpoint Protection solution
-  Microsoft Defender for your nonprofit.
+  Turn on Microsoft Defender for Endpoint as the antivirus for nonprofit PCs, using the licenses included with Microsoft 365 Business Premium.
 icon: file-shield
 ---
 

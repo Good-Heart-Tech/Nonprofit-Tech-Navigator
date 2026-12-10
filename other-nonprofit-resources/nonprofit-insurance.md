@@ -1,7 +1,6 @@
 ---
 description: >-
-  This page outlines the importance of insurance and lists the best places where
-  nonprofits can get insurance plans to meet their needs.
+  Insurance most nonprofits need (general liability, directors and officers, auto, volunteer accident) with ballpark annual costs and where to buy.
 icon: burst
 ---
 

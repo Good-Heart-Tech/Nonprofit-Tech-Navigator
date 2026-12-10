@@ -1,7 +1,6 @@
 ---
 description: >-
-  The government and other sources offer various resources and free services to
-  nonprofit employees that individuals can take advantage of.
+  Benefits available to nonprofit employees: Public Service Loan Forgiveness, 403(b) retirement plans, loan repayment programs, and required coverage.
 icon: briefcase-medical
 ---
 

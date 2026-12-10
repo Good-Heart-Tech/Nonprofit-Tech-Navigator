@@ -1,8 +1,6 @@
 ---
 description: >-
-  In this article, we'll review how nonprofits can apply for the free Microsoft
-  365 offering. To review the benefits for this program, please see our
-  Nonprofit Tech Toolkit.
+  Step-by-step application for free and discounted Microsoft 365 nonprofit licenses through Microsoft Nonprofit Programs, including eligibility.
 icon: windows
 ---
 

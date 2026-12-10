@@ -1,6 +1,7 @@
 ---
 icon: print
-description: Printing & imaging recommendations for nonprofits.
+description: >-
+  Printer pick for small nonprofits: a Brother black-and-white laser. Plus scan-to-email setup and when to use a print shop for color.
 ---
 
 # Printers & Scanners

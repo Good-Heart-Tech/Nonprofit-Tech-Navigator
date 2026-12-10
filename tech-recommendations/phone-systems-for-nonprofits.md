@@ -1,9 +1,7 @@
 ---
 icon: phone
 description: >-
-  The right phone system depends on your nonprofit’s size, Google Workspace or
-  Microsoft 365 use, need for desk vs. softphones, and available IT/admin
-  support.
+  Compare nonprofit phone systems. Quick pick: Grasshopper without desk phones, net2phone with Google Workspace, OIT VoIP with Microsoft 365.
 ---
 
 # Phone Systems for Nonprofits

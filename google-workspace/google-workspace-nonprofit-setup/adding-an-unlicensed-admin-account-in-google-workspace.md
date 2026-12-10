@@ -1,8 +1,6 @@
 ---
 description: >-
-  These instructions will review how to add an unlicensed admin account in
-  Google Workspace (Super Admin role) to allow IT admins to see and manage the
-  systems without having to pay for an extra user.
+  Add a Google Workspace super admin account that needs no paid license, so IT helpers can manage the domain at no extra cost.
 icon: user-group-crown
 ---
 

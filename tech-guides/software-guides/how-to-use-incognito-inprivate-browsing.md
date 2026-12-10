@@ -1,8 +1,6 @@
 ---
 description: >-
-  Incognito/InPrivate windows let you bypass cached data, test websites with a
-  clean session, or sign in with different accounts by opening a temporary
-  browser window that doesn’t save history, cookies.
+  Open an Incognito (Chrome) or InPrivate (Edge) window to test a site with a clean session or sign in to a second account.
 icon: user-hoodie
 ---
 

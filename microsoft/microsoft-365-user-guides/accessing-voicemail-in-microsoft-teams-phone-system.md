@@ -1,7 +1,6 @@
 ---
 description: >-
-  These instructions will help you check your voicemail for both your own
-  account and shared/Team accounts.
+  Check Microsoft Teams voicemail for your own number and for shared team or call-queue voicemail.
 icon: phone
 ---
 

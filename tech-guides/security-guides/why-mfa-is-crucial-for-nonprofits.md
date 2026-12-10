@@ -1,7 +1,6 @@
 ---
 description: >-
-  Multi-factor authentication (MFA) is no longer a luxury. It's a necessity,
-  especially for nonprofits.
+  Why nonprofits should turn on multi-factor authentication (MFA) first, and which method to choose: app, security key, or text message.
 icon: lock
 ---
 

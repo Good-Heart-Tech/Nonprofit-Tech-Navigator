@@ -1,9 +1,7 @@
 ---
 icon: palette
 description: >-
-  Design tools help nonprofits visually communicate their mission effectively,
-  enhancing brand and message impact by creating compelling graphics and
-  engaging a wider audience.
+  Free and discounted design tools for nonprofits: Canva Pro free for nonprofits, plus Affinity, Adobe, and ArtCraft.
 ---
 
 # Design & Creative Tools for Nonprofits

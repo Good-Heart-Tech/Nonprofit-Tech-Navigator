@@ -1,7 +1,6 @@
 ---
 description: >-
-  This page will outline the first steps and best settings for configuring
-  Microsoft 365 for your nonprofit.
+  First-time Microsoft 365 admin setup for nonprofits: licenses, domain, email protection, SPF/DKIM/DMARC, Teams, SharePoint, and security settings.
 icon: screwdriver-wrench
 ---
 

@@ -1,7 +1,6 @@
 ---
 description: >-
-  This page will describe how to update pages and events in the WordPress
-  platform while using the Avada theme.
+  Edit pages and add or update events on a WordPress site built with the Avada theme, for nonprofit staff.
 icon: wordpress
 ---
 

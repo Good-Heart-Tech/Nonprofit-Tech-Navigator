@@ -1,8 +1,6 @@
 ---
 description: >-
-  Setting up Microsoft 365 Multi-Factor Authentication (MFA) bolsters security
-  by requiring an additional layer of verification, safeguarding your account
-  from hackers and unauthorized access.
+  Set up multi-factor authentication (MFA) on your Microsoft 365 account with the Microsoft Authenticator app.
 icon: lock-keyhole
 ---
 

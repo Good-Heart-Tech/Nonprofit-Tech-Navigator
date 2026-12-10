@@ -1,7 +1,6 @@
 ---
 description: >-
-  Clipboard history lets you paste things you copied earlier. Turn it on with
-  Win + V, then use Win + V any time to pick an older clipboard item.
+  Turn on Windows clipboard history and press Win + V to paste something you copied earlier.
 icon: clipboard
 ---
 

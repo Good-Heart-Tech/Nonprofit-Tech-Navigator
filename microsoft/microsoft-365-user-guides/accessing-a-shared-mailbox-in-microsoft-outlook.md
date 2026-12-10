@@ -1,8 +1,6 @@
 ---
 description: >-
-  This guide shows you how to open a shared mailbox in both the Outlook Web App
-  (OWA) and the Outlook Desktop App. Shared mailboxes let teams read and respond
-  to emails from a common email address.
+  Open a shared mailbox (like info@ or office@) in Outlook on the web and the Outlook desktop app.
 icon: mailbox-flag-up
 ---
 

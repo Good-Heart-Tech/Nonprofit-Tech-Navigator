@@ -1,8 +1,6 @@
 ---
 description: >-
-  AI tools can significantly improve the efficiency and productivity of
-  nonprofit organizations by automating repetitive tasks, enhancing content
-  creation, and streamlining workflows.
+  AI tools with nonprofit pricing: Claude, Microsoft Copilot, Google Gemini, and ChatGPT for writing; Canva and Adobe Express for design; Fathom for meeting notes.
 icon: user-robot
 ---
 

@@ -1,7 +1,6 @@
 ---
 description: >-
-  Some websites need cookies to sign you in, load properly, or complete security
-  checks. This guide shows how to allow cookies for a site in Google Chrome.
+  Allow cookies for one website in Google Chrome when it will not sign you in, load, or pass a security check.
 icon: cookie
 ---
 

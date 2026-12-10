@@ -1,8 +1,6 @@
 ---
 description: >-
-  Setting up Google Workspace Multi-Factor Authentication (MFA) bolsters
-  security by requiring an additional layer of verification, safeguarding
-  accounts from unauthorized access and breaches.
+  Admin steps to require 2-step verification (MFA) for every user in a nonprofit Google Workspace, with an enrollment grace period.
 icon: lock-keyhole
 ---
 

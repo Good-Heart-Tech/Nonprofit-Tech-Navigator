@@ -1,7 +1,6 @@
 ---
 description: >-
-  MFA is a critical component of cloud services that helps keep your org safe.
-  Admins can enable it for Microsoft 365 with ease using this guide.
+  Admin steps to require multi-factor authentication (MFA) for every Microsoft 365 user with Security Defaults or Conditional Access.
 icon: lock-keyhole
 ---
 

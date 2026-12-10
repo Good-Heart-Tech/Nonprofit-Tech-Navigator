@@ -1,7 +1,6 @@
 ---
 description: >-
-  This page will outline instructions for how you can download the Microsoft 365
-  apps (Office suite) to your PC.
+  Download and install the Microsoft 365 desktop apps (Word, Excel, Outlook, PowerPoint) on a PC with a nonprofit work account.
 icon: file-doc
 ---
 

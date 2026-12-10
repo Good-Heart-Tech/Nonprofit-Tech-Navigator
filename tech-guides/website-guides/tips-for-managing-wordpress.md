@@ -1,5 +1,6 @@
 ---
-description: This page will provide helpful tips for managing WordPress websites.
+description: >-
+  Six habits that keep a nonprofit WordPress site safe and fast: updates, trusted plugins, strong passwords, 2FA, and Cloudflare caching.
 icon: wordpress-simple
 ---
 

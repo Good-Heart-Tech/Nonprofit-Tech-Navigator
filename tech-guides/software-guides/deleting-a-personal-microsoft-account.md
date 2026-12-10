@@ -1,8 +1,6 @@
 ---
 description: >-
-  This article explains why and how to delete a personal Microsoft account that
-  shares the same email address as a work or school account to prevent confusion
-  and enhance account security.
+  Delete a personal Microsoft account that uses the same email as your work account, so sign-in stops asking which account to use.
 icon: trash-can
 ---
 
